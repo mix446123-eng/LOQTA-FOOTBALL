@@ -1,0 +1,8 @@
+{
+  "appId": "com.loqta.football",
+  "appName": "لقطة كرة القدم",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
